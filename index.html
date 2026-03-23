@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FermeVolaille — Gestion Élevage</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-logo">🐔 FermeVolaille</div>
+        <ul class="nav-liens">
+            <li><a href="#tableau">Tableau de bord</a></li>
+            <li><a href="#animaux">Animaux</a></li>
+            <li><a href="#sante">Santé</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-contenu">
+            <p class="hero-tag">🌾 Gestion d'élevage</p>
+            <h1>Bienvenue à la <span>Ferme Volaille</span></h1>
+            <p class="hero-desc">Suivez la santé et la gestion de vos poulets et canards en un seul endroit.</p>
+            <a href="#tableau" class="btn-hero">Voir le tableau de bord</a>
+        </div>
+    </section>
+
+    <!-- TABLEAU DE BORD -->
+    <section class="section" id="tableau">
+        <div class="container">
+            <h2 class="section-titre">Tableau de <span>bord</span></h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icone">🐔</div>
+                    <div class="stat-info">
+                        <span class="stat-num">124</span>
+                        <span class="stat-label">Poulets</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icone">🦆</div>
+                    <div class="stat-info">
+                        <span class="stat-num">48</span>
+                        <span class="stat-label">Canards</span>
+                    </div>
+                </div>
+                <div class="stat-card vert">
+                    <div class="stat-icone">✅</div>
+                    <div class="stat-info">
+                        <span class="stat-num">158</span>
+                        <span class="stat-label">En bonne santé</span>
+                    </div>
+                </div>
+                <div class="stat-card rouge">
+                    <div class="stat-icone">⚠️</div>
+                    <div class="stat-info">
+                        <span class="stat-num">14</span>
+                        <span class="stat-label">Sous surveillance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LISTE ANIMAUX -->
+    <section class="section section-claire" id="animaux">
+        <div class="container">
+            <h2 class="section-titre">Mes <span>animaux</span></h2>
+            <div class="table-wrapper">
+                <table class="table-animaux">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Type</th>
+                            <th>Nom / Lot</th>
+                            <th>Âge</th>
+                            <th>Poids</th>
+                            <th>Statut</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td>🐔 Poulet</td>
+                            <td>Lot A — Batch 1</td>
+                            <td>8 semaines</td>
+                            <td>2.1 kg</td>
+                            <td><span class="badge vert">Sain</span></td>
+                        </tr>
+                        <tr>
+                            <td>#002</td>
+                            <td>🐔 Poulet</td>
+                            <td>Lot A — Batch 2</td>
+                            <td>8 semaines</td>
+                            <td>1.9 kg</td>
+                            <td><span class="badge orange">À surveiller</span></td>
+                        </tr>
+                        <tr>
+                            <td>#003</td>
+                            <td>🦆 Canard</td>
+                            <td>Lot B — Batch 1</td>
+                            <td>12 semaines</td>
+                            <td>3.4 kg</td>
+                            <td><span class="badge vert">Sain</span></td>
+                        </tr>
+                        <tr>
+                            <td>#004</td>
+                            <td>🦆 Canard</td>
+                            <td>Lot B — Batch 2</td>
+                            <td>10 semaines</td>
+                            <td>3.0 kg</td>
+                            <td><span class="badge rouge">Malade</span></td>
+                        </tr>
+                        <tr>
+                            <td>#005</td>
+                            <td>🐔 Poulet</td>
+                            <td>Lot C — Batch 1</td>
+                            <td>4 semaines</td>
+                            <td>0.8 kg</td>
+                            <td><span class="badge vert">Sain</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUIVI SANTÉ -->
+    <section class="section" id="sante">
+        <div class="container">
+            <h2 class="section-titre">Suivi <span>santé</span></h2>
+            <div class="sante-grid">
+
+                <div class="sante-card">
+                    <div class="sante-header vert-header">
+                        <span class="sante-icone">💉</span>
+                        <h3>Vaccinations</h3>
+                    </div>
+                    <ul class="sante-liste">
+                        <li>
+                            <span class="dot vert"></span>
+                            <div>
+                                <strong>Newcastle</strong>
+                                <p>Lot A — 12 Jan 2025 <span class="badge-small vert">Fait</span></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="dot orange"></span>
+                            <div>
+                                <strong>Grippe aviaire</strong>
+                                <p>Lot B — 20 Jan 2025 <span class="badge-small orange">En attente</span></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="dot vert"></span>
+                            <div>
+                                <strong>Marek</strong>
+                                <p>Lot C — 05 Jan 2025 <span class="badge-small vert">Fait</span></p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sante-card">
+                    <div class="sante-header rouge-header">
+                        <span class="sante-icone">🩺</span>
+                        <h3>Alertes santé</h3>
+                    </div>
+                    <ul class="sante-liste">
+                        <li>
+                            <span class="dot rouge"></span>
+                            <div>
+                                <strong>Canard #004 — Malade</strong>
+                                <p>Symptômes : léthargie, perte d'appétit</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="dot orange"></span>
+                            <div>
+                                <strong>Poulet #002 — Surveillance</strong>
+                                <p>Poids inférieur à la moyenne du lot</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="dot orange"></span>
+                            <div>
+                                <strong>Lot B — Traitement</strong>
+                                <p>Antibiotiques à administrer avant le 25 Jan</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sante-card">
+                    <div class="sante-header marron-header">
+                        <span class="sante-icone">📅</span>
+                        <h3>Prochains soins</h3>
+                    </div>
+                    <ul class="sante-liste">
+                        <li>
+                            <span class="dot marron"></span>
+                            <div>
+                                <strong>Déparasitage Lot A</strong>
+                                <p>Prévu le 28 Janvier 2025</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="dot marron"></span>
+                            <div>
+                                <strong>Pesée générale</strong>
+                                <p>Prévu le 30 Janvier 2025</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="dot marron"></span>
+                            <div>
+                                <strong>Visite vétérinaire</strong>
+                                <p>Prévu le 02 Février 2025</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-claire" id="contact">
+        <div class="container">
+            <h2 class="section-titre">Nous <span>contacter</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icone">📍</span>
+                        <div>
+                            <strong>Adresse</strong>
+                            <p>Ferme Volaille, Route de la Brousse, Cameroun</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icone">📞</span>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <p>+237 6XX XXX XXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icone">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>contact@fermevolaille.cm</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Votre nom" class="champ">
+                    <input type="email" placeholder="Votre email" class="champ">
+                    <textarea placeholder="Votre message..." class="champ textarea"></textarea>
+                    <button type="submit" class="btn-submit">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>🐔 <strong>FermeVolaille</strong> — Gestion d'élevage · © 2025 Tous droits réservés</p>
+    </footer>
+
+</body>
+
+</html>
